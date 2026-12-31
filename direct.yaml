@@ -2,8 +2,7 @@ payload:
  - DOMAIN,sub.store
  - DOMAIN-SUFFIX,sbcorp.lol
  - DOMAIN-SUFFIX,hostcram.com
- - DOMAIM-SUFFIX,agapo.cyou
- - DOMAIM-SUFFIX,66a.net
+ - DOMAIN-SUFFIX,66a.net
  - DOMAIN,recaptcha.google.cn
  - DOMAIN-SUFFIX,pro.xns.one
  - DOMAIN-SUFFIX,micu.hk
